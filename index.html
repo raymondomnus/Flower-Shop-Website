@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jemay’s Handicraft Flower Shop | Everlasting Handmade Blooms</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="logo">Jemay's 🌸</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Shop</a></li>
+            <li><a href="#occasions">Occasions</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn-primary nav-btn">Order Now</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Everlasting Blooms, Handcrafted with Love</h1>
+            <p>Beautiful, bespoke artificial floral arrangements that last a lifetime. Locally handcrafted in the Philippines.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn-primary">Browse Flowers</a>
+                <a href="#custom" class="btn-secondary">Request Custom Order</a>
+            </div>
+            <div class="trust-badges">
+                <span><i class="fas fa-hand-sparkles"></i> 100% Handmade</span>
+                <span><i class="fas fa-palette"></i> Fully Customizable</span>
+                <span><i class="fas fa-tags"></i> Affordable Luxury</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us" class="features">
+        <h2>Why Choose Jemay's?</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <i class="fas fa-seedling"></i>
+                <h3>Handmade Quality</h3>
+                <p>Meticulously crafted petal by petal.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-wallet"></i>
+                <h3>Affordable Pricing</h3>
+                <p>Premium aesthetics without the premium price tag.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-paint-brush"></i>
+                <h3>Custom Designs</h3>
+                <p>Your colors, your style, your vision.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <h2>Our Best Sellers</h2>
+        <p class="section-sub">Limited handmade stock available. Order yours today!</p>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x300/F8C8DC/333333?text=Classic+Rose" alt="Classic Rose Bouquet">
+                <h3>Classic Romance Rose Bouquet</h3>
+                <p class="desc">Timeless red and pink artificial roses.</p>
+                <p class="price">₱850.00</p>
+                <button class="btn-primary" onclick="orderItem('Classic Romance Rose Bouquet')">Order via Chat</button>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x300/FFF5E1/333333?text=Pastel+Peony" alt="Pastel Peony Dream">
+                <h3>Pastel Peony Dream</h3>
+                <p class="desc">Soft, elegant peonies perfect for gifting.</p>
+                <p class="price">₱950.00</p>
+                <button class="btn-primary" onclick="orderItem('Pastel Peony Dream')">Order via Chat</button>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x300/9CAF88/333333?text=Sunflower" alt="Sunny Sunflower">
+                <h3>Sunny Days Sunflower</h3>
+                <p class="desc">Brighten someone's day instantly.</p>
+                <p class="price">₱700.00</p>
+                <button class="btn-primary" onclick="orderItem('Sunny Days Sunflower')">Order via Chat</button>
+            </div>
+             <div class="product-card">
+                <img src="https://via.placeholder.com/300x300/C9A227/333333?text=Tulip+Bundle" alt="Tulip Bundle">
+                <h3>Elegant Tulip Bundle</h3>
+                <p class="desc">Minimalist and chic arrangement.</p>
+                <p class="price">₱800.00</p>
+                <button class="btn-primary" onclick="orderItem('Elegant Tulip Bundle')">Order via Chat</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="occasions" class="occasions">
+        <h2>Perfect For Every Moment</h2>
+        <div class="occasion-grid">
+            <div class="occasion-card"><h3>Birthdays</h3></div>
+            <div class="occasion-card"><h3>Anniversaries</h3></div>
+            <div class="occasion-card"><h3>Weddings</h3></div>
+            <div class="occasion-card"><h3>Graduations</h3></div>
+        </div>
+    </section>
+
+    <section id="custom" class="custom-order">
+        <div class="custom-content">
+            <h2>Have a Specific Vision?</h2>
+            <p>Tell us your favorite colors, flowers, and budget. We'll craft a unique masterpiece just for you.</p>
+            <a href="#contact" class="btn-primary">Request Custom Bouquet</a>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2>Happy Customers</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p>"The attention to detail is amazing! It looks so real and my mom loved her Mother's Day gift."</p>
+                <h4>- Maria Santos</h4>
+            </div>
+            <div class="testimonial-card">
+                <p>"Ordered custom boutonnieres for our wedding. Affordable and beautiful. Highly recommended!"</p>
+                <h4>- Mark & Joy</h4>
+            </div>
+            <div class="testimonial-card">
+                <p>"Fast transaction and very accommodating seller. The flowers are elegant."</p>
+                <h4>- Chloe D.</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-text">
+            <h2>The Story of Jemay's</h2>
+            <p>What started as a passionate hobby in our small local home has blossomed into Jemay's Handicraft Flower Shop. We believe that expressing love and gratitude shouldn't wilt away. That's why we pour our heart into every artificial arrangement, ensuring that your special moments are preserved forever with high-quality, handcrafted blooms.</p>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <h2>Make someone smile today 🌸</h2>
+        <p>Order your handcrafted bouquet now before our weekly slots fill up!</p>
+        <a href="#contact" class="btn-secondary">Message Us Now</a>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Get in Touch & Order</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Direct Messaging</h3>
+                <p>Fastest way to order! Send us a message on your preferred app:</p>
+                <div class="social-buttons">
+                    <a href="#" class="btn-social messenger"><i class="fab fa-facebook-messenger"></i> Messenger</a>
+                    <a href="#" class="btn-social whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                </div>
+                <p class="phone"><i class="fas fa-phone"></i> +63 9XX XXX XXXX</p>
+                <p class="location"><i class="fas fa-map-marker-alt"></i> Philippines</p>
+            </div>
+            <form class="order-form">
+                <h3>Send an Inquiry</h3>
+                <input type="text" placeholder="Your Name" required>
+                <input type="text" placeholder="Contact Number / Email" required>
+                <textarea placeholder="Tell us what you're looking for..." rows="4" required></textarea>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Jemay's Handicraft Flower Shop</div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#products">Shop</a>
+                <a href="#about">About</a>
+            </div>
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Jemay's Handicraft Flower Shop. All Rights Reserved.</p>
+    </footer>
+
+    <a href="#contact" class="floating-chat"><i class="fab fa-facebook-messenger"></i></a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
